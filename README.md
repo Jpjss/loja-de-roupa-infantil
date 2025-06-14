@@ -20,7 +20,7 @@ Your project is live at:
 
 Continue building your app on:
 
-**[https://v0.dev/chat/projects/nunYR2y2aZb](https://v0.dev/chat/projects/nunYR2y2aZb)**
+
 
 ## How It Works
 
